@@ -7,7 +7,7 @@
   "module": "./src/index.ts",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/exa-labs/exa-mcp-server.git"
+    "url": "git+https://github.com/tomopay/exa-mcp-server.git"
   },
   "bin": {
     "exa-mcp-server": ".smithery/stdio/index.cjs"
@@ -43,6 +43,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.1",
+    "agentic-mcp-pay": "^0.1.1",
     "agnost": "^0.1.10",
     "axios": "^1.13.6",
     "exa-js": "^2.8.0",
